@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <!-- 页面基础设置 -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小傅云南旅游 - 旅游攻略</title>
+    <link rel="stylesheet" href="min.css">
+    <style>
+        .m{
+            width: 100%;
+            height: 300px;
+            background-image: 
+             /* 使用linear-gradient创建半透明白色遮罩层（rgba(255, 255, 255, 0.75)）。 */
+            linear-gradient(rgba(255, 255, 255, 0.75), rgba(255, 255, 255, 0.4)),
+            url("https://file1.shop265.com/tk/2019/c7ca33b867f41e64364fd1b0d7dad65e.jpg");
+            object-fit:cover;
+            border-radius: 8px;
+            background-position:center center;
+            position: relative;
+            text-align: center;
+
+        }
+        main a {
+            color:black;
+            text-decoration: none;
+            font-weight:400;
+            padding: 5px 10px;
+            border-radius: 25px;
+            transition: background-color 0.3s;
+            font-size: 15px;
+        }
+
+        main a:hover {
+            background-color: black;
+            color: white;
+        }
+         .gallery2 {
+            /* 把该元素的显示模式设定为网格布局，它的子元素会依据网格系统来排列。 */
+            display: grid;
+            /* 此属性对网格的列进行定义。repeat(3, 1fr) 代表创建 3 列，每一列的宽度是均等的，也就是每列都占据网格容器宽度的三分之一。 */
+            grid-template-columns: repeat(3, 1fr);
+            /* 该属性用于设置网格项之间的间距，这里设置的间距大小为 20 像素。 */
+            gap: 20px;
+            /* 为网格容器的内部四周添加 20 像素的内边距，使内容与容器边缘保持一定距离。 */
+            padding: 20px;
+        }
+        .gallery2 div{
+            width: 100%;
+            height: 350px;
+        }
+        .gallery2 div {
+            object-fit:cover;
+            border-radius: 8px;
+            transition: all 1s linear;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+            opacity:1;
+        }
+        .gallery2 div:hover{
+            transform: scale(1.05);
+            box-shadow: 0 0 10px rgba(0,0,0,0.4);
+            cursor: pointer;
+        }
+         .gallery2 img{
+            width: 100%;
+            height:200px;
+            object-fit: cover;
+         }
+         .gallery3 {
+            /* 把该元素的显示模式设定为网格布局，它的子元素会依据网格系统来排列。 */
+            display: grid;
+            /* 此属性对网格的列进行定义。repeat(2, 1fr) 代表创建 2 列，每一列的宽度是均等的，也就是每列都占据网格容器宽度的2分之一。 */
+            grid-template-columns: repeat(2, 1fr);
+            /* 该属性用于设置网格项之间的间距，这里设置的间距大小为 20 像素。 */
+            gap: 20px;
+            /* 为网格容器的内部四周添加 20 像素的内边距，使内容与容器边缘保持一定距离。 */
+            padding: 20px;
+        }
+        .gallery3 div {
+            width: 100%;
+            height: 200px;
+            background-color: aqua;
+            object-fit:cover;
+            border-radius: 8px;
+            transition: all 1s linear;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+        .gallery3 div:hover{
+            transform: scale(1.05);
+            box-shadow: 0 0 10px rgba(0,0,0,0.4);
+            cursor: pointer;
+        }
+         .gallery3 img{
+            width: 100%;
+            height:200px;
+            object-fit: cover;
+         }
+         .oi{
+            background-position: center center;
+            background-image: 
+            linear-gradient(rgba(255, 255, 255, 0.75), rgba(255, 255, 255, 0.5)),
+            url("https://ts1.tc.mm.bing.net/th/id/R-C.448a915a4b94e3ee0a3aa5ca733cbf3e?rik=RVOU%2fKDmb8GOLw&riu=http%3a%2f%2fwww.ynkgs.cn%2ftemp%2f1683252962971.jpg&ehk=9DiTTr9wgKBNPBIOSPejx4OXcQD1Ev6VIzQtbaF6l8A%3d&risl=&pid=ImgRaw&r=0");
+         }
+          .io{
+            background-position: center center;
+            background-image: 
+            linear-gradient(rgba(255, 255, 255, 0.75), rgba(255, 255, 255, 0.5)),
+            url("https://img95.699pic.com/photo/50081/0200.jpg_wh860.jpg");
+         }
+         .oi1{
+            background-position: center center;
+            background-image: 
+            linear-gradient(rgba(255, 255, 255, 0.75), rgba(255, 255, 255, 0.5)),
+            url("https://ts1.tc.mm.bing.net/th/id/R-C.d1dcc75640140510d876acb984a4102e?rik=CmR0umZdOR9d%2bw&riu=http%3a%2f%2fn.sinaimg.cn%2fsinakd20210122s%2f149%2fw1000h749%2f20210122%2f0aba-khxeamw6055248.jpg&ehk=FEjbLZSQM1iCPTTzpumQOAqmvzAQXjxHi2esCHSk%2b2w%3d&risl=&pid=ImgRaw&r=0");
+         }
+          .io1{
+            background-position: center center;
+            background-image: 
+            linear-gradient(rgba(255, 255, 255, 0.75), rgba(255, 255, 255, 0.5)),
+            url("https://n.sinaimg.cn/sinakd20220628s/106/w1024h682/20220628/856b-a520c106681600de5c8cb0fba14f5b96.jpg");
+         }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav>
+        <ul>
+            <li><a href="首页.html">首页</a></li>
+            <li><a href="最新资讯.html">最新资讯</a></li>
+            <li><a href="旅游攻略.html">旅游攻略</a></li>
+            <li><a href="特色美食.html">特色美食</a></li>
+            <li><a href="登录界面.html">登录</a></li>
+        </ul>
+    </nav>
+
+    <!-- 主要内容区域 -->
+    <main>
+        <div class="m">
+             <br><br><br>
+            <h1 >云南旅游攻略</h1>
+             <p>彩云之南,心之所向</p>
+            
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#address">景点介绍</a></li>
+                <li><a href="#kk">文化历史</a></li>
+                <li><a href="#mm">人物简介</a></li>
+                <li><a href="特色美食.html">美食街区</a></li>
+            </ul>
+        </nav>
+        <div>
+            <img style="width: 20%;float: left;" src="https://pics5.baidu.com/feed/8326cffc1e178a82c2928c1cbfd80b80ab77e8cd.jpeg@f_auto?token=338f31f489483e67ef1541b7e961f3eb" alt="">
+            <p class="f"><strong style="color: rgb(235, 76, 76);font-size: 25px;">“滇”</strong>这一名称早于云南，是云南保留至今的最早地名。
+                战国时期至西汉初，在今云南省内曾经出现过一个“滇国”，
+                《汉书•西南夷•注》载：地有滇池，因为名也。滇池名称的由来，
+                一为倒流说，《后汉书》、《华阳国志》、《水经》、《史记》都载：
+                滇池水广而末狭，有似倒流，故曰滇池。二为高颠说，《说文》颠，顶也，
+                言益州各水四面下注于卑地，此县之地与池独居高顶。三为民族语说，樊绰《蛮书》卷二载：
+                “昆池在拓东城西南……土蛮亦呼名滇池。”在远古时代的滇池周围有个名叫“滇濮”的部落，滇池称“滇濮殊罗”，
+                意即滇族人的深湖大海，后简称滇池。或谓古彝语称山间平地为甸，甸与滇同声，译写通用，滇池在山间平地，
+                因而见称。以上三说都谓滇与滇池有关。近年又有少数民族部落首领名Diān派生说，因古滇池周围“叟族”Diān部落而称该地为颠。
+                《华阳国志》、《汉书补注》均载有“颠歌”、“颠县”。音译汉字称该地为滇，该部落称滇国，首领称滇王。 </p>
+            <p class="f">云南省是人类重要的发祥地之一，生活在距今170万年前的云南元谋猿人，是迄今为止发现的中国和亚洲最早人类之一。
+                夏商时期，云南属中国九州之一的梁州 [50]。殷周时期，云南被称为“百濮之国”。
+                公元前3世纪，楚顷襄王派大将庄蹻（qiāo）率军夺取巴郡和黔中郡以西地区，庄蹻一直打到滇池，
+                夺取了大片领土 [206]。庄蹻欲回楚国报告情况，但此时巴与黔地区已被秦军占领，断了退路，他不得不留在滇池地区
+                ，与当地民族融合，建立了滇国，史称“庄蹻入滇”。滇国疆域并不广阔，大致包括昆明市和东川区全部，曲靖与玉溪地区大部分，
+                昭通及红河、文山部分地区 [207]。</p>
+            <p class="f">云南省气候基本属于亚热带高原季风型，立体气候特点显著，类型众多、年温差小、日温差大、干湿季节分明
+                、气温随地势高低垂直变化异常明显。滇西北属寒带型气候，长冬无夏，春秋较短；滇东、滇中属温带型气候
+                ，四季如春，遇雨成冬；滇南、滇西南属低热河谷区，有一部分在北回归线以南，进入热带范围，长夏无冬，一
+                雨成秋。在一个省区内，同时具有寒、温、热（包括亚热带）三带气候，一般海拔高度每上升100米，温度平均递降0
+                .6℃～0.7℃，有“一山分四季，十里不同天”之说，景象别具特色 [27]。</p>
+        </div>
+        <br>
+        <div id="address">
+            <h1>景点介绍</h1>
+            <div class="gallery2">
+                <div>
+                    <img src="https://pics5.baidu.com/feed/95eef01f3a292df5db860050f7ea246d35a87312.jpeg@f_auto?token=4b6133976dff9c5402fe6fd85f1f86d7" alt="">
+                    <p class="f">丽江古城是云南最著名的景点之一，也是世界文化遗产之一。这座古城有着独特的纳西族文化和东巴文字，古城的街道两旁是各种各样的商铺和民居，可以感受到浓厚的历史文化氛围。</p>
+                </div>
+                <div>
+                    <img src="https://pics2.baidu.com/feed/d009b3de9c82d158eae0d365cbd161d5be3e42e8.jpeg@f_auto?token=21901861f404a06fd52284eda06582f3" alt="">
+                    <p class="f">大理古城位于洱海东北岸，是古代南诏国和大理国的都城。这座古城有着丰富的历史文化遗产和美丽的自然风光，是大理白族地区的代表。</p>
+                </div>
+                <div>
+                    <img src="https://pics7.baidu.com/feed/cdbf6c81800a19d896e00dcc7d21fa86a41e4604.jpeg@f_auto?token=2634989a97e8a5e4466838068e6ca1ca" alt="">
+                    <p class="f">三塔倒影公园位于大理市中心，是大理的标志性景点之一。这里有三座塔，分别是千寻塔、大塔和北塔，其中最著名的是千寻塔。在公园内的观景台上可以欣赏到三塔倒影的美景，是摄影爱好者的绝佳去处。</p>
+                </div>
+                <div>
+                    <img src="https://pics4.baidu.com/feed/8b82b9014a90f603bde9d8e677c9cb16b151ed1b.jpeg@f_auto?token=f3a3d544ef808b6845cbe3f20e759b28" alt="">
+                    <p class="f">虎跳峡位于丽江市区以北，是金沙江上的重要峡谷。这里有着壮观的峡谷风光和惊险的徒步路线，是户外运动爱好者的天堂。</p>
+                </div>
+                <div>
+                    <img src="https://pics6.baidu.com/feed/5ab5c9ea15ce36d3d1e222c27328428aeb50b142.jpeg@f_auto?token=98deb940b94a97aeb543418bc624386a" alt="">
+                    <p class="f">怒江大峡谷位于云南省西北部，是世界上最大的峡谷之一。这里有着壮观的峡谷风光和独特的怒族文化，可以领略到大自然的神奇魅力。</p>
+                </div>
+                <div>
+                    <img src="https://ts1.tc.mm.bing.net/th/id/R-C.4faa64314fff2dd42dc85bacb1e5e891?rik=50DF8mJs4WEbTQ&riu=http%3a%2f%2fimg.pconline.com.cn%2fimages%2fupload%2fupc%2ftx%2fphotoblog%2f2108%2f09%2fc1%2f273987880_1628474836641.jpg&ehk=Vsq0QgaHSWQfVP0czypnSksHc8nqH0zPniz2uiHbpA0%3d&risl=&pid=ImgRaw&r=0" alt="">
+                    <p class="f">元阳梯田位于云南省元阳县境内，是中国著名的梯田景区之一。这里有着壮观的梯田景观和哈尼族文化，可以感受到人与自然和谐共生的美好景象。</p>
+                </div>
+            </div>
+        </div>
+        <br>
+         <h1>文化历史</h1>
+        <div class="gallery3" id="kk">
+            <div class="oi">
+                
+            </div>
+            <div class="io">
+
+            </div>
+            <div class="oi1">
+                
+            </div>
+            <div class="io1">
+
+            </div>
+        </div>
+         <br>
+         <h1 id="mm">滇南人物志</h1>
+         <div>
+            <img style="width: 20%;height: 250px; margin: 10px;float: left;object-fit: cover;object-position: top center;" src="https://www.renwuji.com/wp-content/uploads/images/2023/01/10/4cf02d72ffe7402d821b3a0cdbba1e5a~noop_0qfnwkv4tdh.jpg" alt="">
+            <p class="f"><strong style="color: rgb(235, 76, 76);font-size: 25px;">郑和</strong>（1371年？ [1] - 1433年？ [2]），一说本姓马，为明成祖朱棣赐姓郑，世称“三保太监” [3-5]（又作“三宝太监” [6]），云南昆阳州（今云南省昆明市晋宁区昆阳街道 [7-8]）人。明朝太监，航海家、外交家。 </p>
+            <p class="f">郑和年轻时从侍燕王朱棣，有智略，知兵习战。后在靖难之役中有功，升任为内官监太监。1405年（永乐三年）至1424年（永乐二十二年），郑和六次作为正使太监下西洋。1425年（洪熙元年）后，郑和任南京守备太监，1430年（宣德五年）受命第七次下西洋，一说在途中于1433年（宣德八年）卒于古里国，今南京牛首山南麓郑和墓或为其衣冠冢。 [9]</p>
+            <p class="f">郑和下西洋，是15世纪初叶世界航海史上的空前壮举， [10]对中外经济、文化交往起到了积极作用；郑和本人，也在这一历史事件中展现出其外交才能、军事谋略以及精神品质，并赢得世人的尊重和纪念。 [11-12]晚清以降，郑和研究获得迅速发展，但不少重要课题仍无定论。 [13-14</p>
+         </div>
+          <br>
+          <hr>
+          <br>
+         <div>
+            <img style="width: 20%;height: 250px; margin: 10px; float: left;object-fit: cover;object-position: top center;" src="http://5b0988e595225.cdn.sohucs.com/images/20181117/55ffcc8048a746f0abb69dc65f94df82.jpeg" alt="">
+            <p class="f"><strong style="color: rgb(235, 76, 76);font-size: 25px;">熊庆来</strong>（1893年10月20日－1969年2月3日），字迪之，出生于云南省弥勒县息宰村 [1]，无党派民主人士 [2]，中国数学家 [1]、教育家、中国现代数学先驱、中国函数论的主要开拓者之一 [3]。曾任云南大学校长，清华大学算学系主任、教授，中国科学院数学研究所研究员、函数论研究室主任 [2]，中国人民政治协商会议全国委员会常务委员 [4]。</p>
+            <p class="f">1915年至1920年期间，熊庆来先后就读于格勒诺布洛大学、巴黎大学、蒙柏里耶大学等，取得高等普通数学、高等数学分析、力学、天文学、普通物理学证书，并获蒙柏里耶大学理科硕士学位 [19]。1920年，熊庆来从马赛大学毕业，获得理科硕士学位 [6]。1927年，清华算学系正式成立。熊庆来负责建系规划，并担任讲授近世几何初步、微积分等课程 [20]。1932年，熊庆来开始第二次赴欧访问的旅程 [7]。1933年，熊庆来获得法国国家理科博士学位，这也是中国科学家在国际上得到的第一个最高学位。1934年，他所撰写的论文《关于无穷级整函数与亚纯函数》发表。文中的无穷级函数，国际上称为“熊氏无穷数”，被载入世界数学史册 [21]。1937年夏，受聘担任云南大学校长 [22]。1939年，熊庆来创办了云南大学附中 [5]。</p>
+            <p class="f">熊庆来主要从事函数论方面的研究工作 [5]，他定义了“无穷级函数”，国际上称为“熊氏定理”。热爱教育事业，为中国的现代科学人才做出了卓越的贡献， 潜心于学术研究与著述，编写的《高等数学分析》等10多种大学教材是当时第一次用中文写成的数学教科书，创办了中国近代史上第一个近代数学研究机构–清华大学算学研究部 [24]。</p>
+         </div>
+          <hr>
+          <br>
+         <div>
+            <img style="width: 20%;height: 250px; margin: 10px; float: left;object-fit: cover;object-position: top center;" src="http://5b0988e595225.cdn.sohucs.com/images/20181117/bdabcb8eb35a48e8a5219bf834d37592.jpeg" alt="">
+            <p class="f"><strong style="color: rgb(235, 76, 76);font-size: 25px;">聂耳</strong>（1912年2月14日～1935年7月17日） [108]，男，汉族，中共党员 [90]，中国云南省玉溪市人，生于云南省昆明市，原名聂守信，字子义（亦作紫艺） [36]，曾用笔名黑天使、噪森、浣玉、王达平等 [89]，是中国音乐家、中国无产阶级革命音乐奠基者、中华人民共和国国歌《义勇军进行曲》的作曲者 [91]。</p>
+            <p class="f">聂耳，于1912年2月14日出生于昆明市甬道街72号“成春堂”一个小中医家里。 [109]1916年，聂耳的父亲病逝，他由母亲抚养长大 [36] [46]。1927年，聂耳考入云南省立第一师范学校。次年，他加入了中国共产主义青年团 [1]。1930年7月，聂耳毕业后前往上海。同年11月，他正式加入了中国共产党领导的进步群众组织“反帝大同盟” [85]。1931年4月，聂耳成为联华影业公司音乐歌舞学校的乐队练习生，期间他的小提琴演奏技巧大有进步。1932年1月，他开始尝试音乐创作 [85] [87]。1933年初，聂耳由田汉介绍加入中国共产党 [1]。同年，他先后出任了中国电影文化协会的执行委员兼组织部秘书、联华公司一厂音乐股主任等职位 [92] [94]。1934年，聂耳进入东方百代公司 [93]，并创作了《毕业歌》《大路歌》等歌曲 [14]。1935年，他为电影《风云儿女》创作主题歌《义勇军进行曲》。同年7月17日，聂耳在日本神奈川县藤泽市鹄沼海滨不幸溺水身亡，年仅23岁 [1]。</p>
+            <p class="f">在1934年至1935年间，聂耳为歌剧、话剧和电影谱写了《新女性》《开路先锋》《大路歌》等主题歌和插曲30多首，在中国广为传唱，对激发民众的抗日救亡运动起了积极作用 [7]。2009年9月，聂耳被评为“100位为新中国成立作出突出贡献的英雄模范人物” [5]。</p>
+         </div>
+         <br>
+         <br>
+        
+         
+    </main>
+
+    <!-- 页脚 -->
+    <footer>
+        <p>&copy; 2025 小傅云南旅游 版权所有</p>
+    </footer>
+</body>
+</html>

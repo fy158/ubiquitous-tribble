@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <!-- 页面基础设置 -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小傅云南旅游 - 特色美食</title>
+    <link rel="stylesheet" href="min.css">
+    <style>
+        /* 相册专用样式 */
+        .gallery {
+            /* 把该元素的显示模式设定为网格布局，它的子元素会依据网格系统来排列。 */
+            display: grid;
+            /* 此属性对网格的列进行定义。repeat(4, 1fr) 代表创建 4 列，每一列的宽度是均等的，也就是每列都占据网格容器宽度的4分之一。 */
+            grid-template-columns: repeat(4, 1fr);
+            /* 该属性用于设置网格项之间的间距，这里设置的间距大小为 20 像素。 */
+            gap: 20px;
+            /* 为网格容器的内部四周添加 20 像素的内边距，使内容与容器边缘保持一定距离。 */
+            padding: 20px;
+        }
+        .gallery1 {
+            /* 把该元素的显示模式设定为网格布局，它的子元素会依据网格系统来排列。 */
+            display: grid;
+            /* 此属性对网格的列进行定义。repeat(3, 1fr) 代表创建 3 列，每一列的宽度是均等的，也就是每列都占据网格容器宽度的三分之一。 */
+            grid-template-columns: repeat(3, 1fr);
+            /* 该属性用于设置网格项之间的间距，这里设置的间距大小为 20 像素。 */
+            gap: 20px;
+            /* 为网格容器的内部四周添加 20 像素的内边距，使内容与容器边缘保持一定距离。 */
+            padding: 20px;
+        }
+        .gallery img{
+            width: 100%;
+            height: 200px;
+        }
+        .gallery1 video{
+            width: 100%;
+            height: 300px;
+            position: relative;
+            z-index:1;
+        }
+        .gallery img,.gallery1 video {
+            object-fit:cover;
+            border-radius: 8px;
+            transition: all 1s linear;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+            opacity:1;
+        }
+        .gallery img:hover,.gallery1 video:hover{
+            transform: scale(1.05);
+            box-shadow: 0 0 10px rgba(0,0,0,0.4);
+            cursor: pointer;
+        }
+        .test{
+            background-image:
+            /* 使用linear-gradient创建半透明白色遮罩层（rgba(255, 255, 255, 0.75)）。 */
+            linear-gradient(rgba(255, 255, 255, 0.75), rgba(255, 255, 255, 0.6)),
+            /* url("https://q5.itc.cn/q_70/images01/20250602/f917c45f7f2441c3ab63f50baabb9215.jpeg"); */
+            /* opacity: 0.75; */
+        }
+        .test img{
+            width: 200px;
+            height: 150px;
+            overflow: hidden;
+            border: 2px #ccc solid;
+            float: left;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="yun" >
+
+    </div>
+    <!-- 导航栏 -->
+    <nav class="ul" >
+        <ul>
+            <li><a href="首页.html">首页</a></li>
+            <li><a href="最新资讯.html">最新资讯</a></li>
+            <li><a href="旅游攻略.html">旅游攻略</a></li>
+            <li><a href="特色美食.html">特色美食</a></li>
+            <li><a href="登录界面.html">登录</a></li>
+        </ul>
+    </nav>
+
+    <!-- 主要内容区域 -->
+    <main>
+        <h1>美食街区</h1>
+         <div id="address">
+            <div class="gallery2">
+                <div>
+                    <img src="https://tse3-mm.cn.bing.net/th/id/OIP-C.HQf59Ahpk_Cp4nyiQLhD4wHaFj?w=228&h=180&c=7&r=0&o=5&dpr=1.9&pid=1.7" alt="">
+                    <p class="f">南强街巷是昆明历史文化老街区之一，是昆明最热闹的夜市街之一，也是许多年轻人的网红美食打卡地，被评为“国家级夜市街区”“云南省夜经济示范街区”。
+                        这里汇聚了云南各州市的名小吃、东南亚美食，烤肉、奶茶、烧豆腐、酸汤米线、香辣蟹、</p>
+                </div>
+                <div>
+                    <img src="https://tse2-mm.cn.bing.net/th/id/OIP-C._bHzq8uVqJ3F1xTfXSuD6QHaE8?w=272&h=181&c=7&r=0&o=5&dpr=1.9&pid=1.7" alt="">
+                    <p class="f">丽江四方街位于丽江古城中心，是丽江古城里面比较知名的美食聚集地，短短窄窄的街道两侧，包含了数十家小餐馆，以经营小锅米线、砂锅饭、火腿炒饭等民间美食为主，
+                        种类繁多，有牦牛奶、鸡豆凉粉、腊排骨、三文鱼、纳西烤鱼等。
+                        </p>
+                </div>
+                <div>
+                    <img src="https://tse1-mm.cn.bing.net/th/id/OIP-C.raqMrzMlcRCJ5Nq380ClZAHaFj?w=262&h=197&c=7&r=0&o=5&dpr=1.9&pid=1.7" alt="">
+                    <p class="f">关上食菌一条街位于昆明关兴路、金汁路、关平路上，是官渡区食品安全示范街，是一条闻名遐迩的野生菌美食街，也是昆明著名的美食街。
+                        无论杂菌、牛肝菌还是松茸，能品尝到野生菌火锅、刺身、爆炒野生菌。
+                    </p>
+                </div>
+                <div>
+                    <img src="https://ts1.tc.mm.bing.net/th/id/R-C.0d6eaac48df73b9f08f7c164a61fed62?rik=KaHstC5c3rNOAg&riu=http%3a%2f%2fimg.pconline.com.cn%2fimages%2fphotoblog%2f7%2f8%2f7%2f0%2f7870850%2f20092%2f10%2f1234271737319.jpg&ehk=ufvvxdBeQepW157KxLEDeJfzAFjIW8krdfGzRvvuFmY%3d&risl=&pid=ImgRaw&r=0" alt="">
+                    <p class="f">黑山羊一条街位于丽江长水路金凯广场附近，是丽江著名的美食街，也是丽江一条吃黑山羊火锅的特色食街。黑山羊火锅是丽江的一道特色美食，
+                        堪称丽江一绝，在长水路金凯广场附近形成了“黑山羊一条街”的壮观场景。
+                        </p>
+                </div>
+                <div>
+                    <img src="https://tse1-mm.cn.bing.net/th/id/OIP-C.9pOt-O9vfuS3xIKpQgDGXAHaE6?w=289&h=192&c=7&r=0&o=5&dpr=1.9&pid=1.7" alt="">
+                    <p class="f">丽江古城美食一条街是丽江著名的美食街，也是丽江古城特色美食街，在丽江古城大石桥附近，临近古城酒吧一条街。最为集中的地方当数丽江古城美食一条街
+                        ，其出名度可与古城酒吧一条街相媲美，以经营米灌肠等特色民间小吃为主
+                    </p>
+                </div>
+                <div>
+                    <img src="https://image.maigoo.com/upload/images/20220909/16302824264_640x426.jpg" alt="">
+                    <p class="f">西双版纳星光夜市位于云南省西双版纳州景洪城边的告庄，地处美丽的澜沧江边，是一条具有傣族风味的夜市烧烤街，集观光、餐饮、娱乐、夜市为一体，
+                        号称是东南亚最大的夜市，也是来西双版纳旅游必去的网红美食打卡地之一。</p>
+                </div>
+            </div>
+        </div>
+        <br>
+        <h1>云南美食攻略</h1>
+        <div class="test">
+            <div>
+                <img src="https://pics6.baidu.com/feed/ac4bd11373f08202255c1376b38b3ae2aa641b29.jpeg@f_auto?token=a58dd80f5456dcd6e1e13f87203318e4" alt="">
+             <div style="display: inline-block;width: 80%;">
+                <p style="background-color: rgb(61, 59, 59);color: white;width: 100%;text-align: left;"><strong>&nbsp;大救驾</strong></p>
+             <p style="text-align: left;text-indent: 1em;opacity: 0.7;">要说云南的经典名菜，大救驾绝对是榜上有名。
+                这是一道腾冲地区的传统小吃，也叫炒饵块。这道看似简单的炒饵块，实则暗藏玄机,选用上等粳米制成的饵块要切成菱形薄片，在土灶铁锅中与宣威火腿片、土鸡蛋、时令鲜蔬一同爆炒
+                。最讲究的是火候的掌控，既要让饵块外焦里嫩，又要保持配菜的鲜脆口感。出锅前撒上一把碧绿的葱花
+                ，淋上几滴腾冲特产的酱油，顿时香气四溢。
+             </p>
+             </div>
+            </div>
+            <hr>
+            <div>
+                <img src="https://pics6.baidu.com/feed/a08b87d6277f9e2f74c3c3bae740282bb999f30b.jpeg@f_auto?token=d2968418ed06543f5aca312b49e6e82d" alt="">
+             <div style="display: inline-block;width: 80%;">
+                <p style="background-color: rgb(61, 59, 59);color: white;width: 100%;text-align: left;"><strong>&nbsp;山官牛头</strong></p>
+             <p style="text-align: left;text-indent: 1em;opacity: 0.7;">山官牛头是云南西部景颇族的传统大菜，这道菜选用当地黄牛头为主料，
+                配以景颇族特有的香料和山野食材，经过独特的烹制工艺，呈现出浓郁的民族风味。每逢重要节日或贵客来访，主人会将炖好的牛头肉盛放在特制的竹编大盘中，
+                配以酸辣蘸水和糯米饭，邀请宾客围坐共享。席间，主人还会唱起古老的敬酒歌，表达对客人的热情与祝福。
+            </p>
+             </div>
+            </div>
+             <hr>
+            <div>
+                <img src="https://pics3.baidu.com/feed/2fdda3cc7cd98d10349fb534d94f79017aec90e8.jpeg@f_auto?token=ee607cfa5fae911170efbe2496f7bcf4" alt="">
+             <div style="display: inline-block;width: 80%;">
+                <p style="background-color: rgb(61, 59, 59);color: white;width: 100%;text-align: left;"><strong>&nbsp;水煎乳饼</strong></p>
+             <p style="text-align: left;text-indent: 1em;opacity: 0.7;">水煎乳饼是大理白族和石林彝族的一道传统美食，乳饼就是用牛奶或羊奶制作的一种乳酪，
+                当地人也称之为乳豆腐。乳饼在热油中滋滋作响，边缘渐渐泛起金黄，浓郁的奶香混合着油脂的香气在空气中弥漫。当地人喜欢将煎好的乳饼蘸上白糖或椒盐，
+                外酥里嫩的口感中，既有奶制品的醇厚，又带着微微的焦香，别具风味。
+            </p>
+             </div>
+            </div>
+            <hr>
+            <div>
+                <img src="https://pics5.baidu.com/feed/8c1001e93901213f3b2d3a2bac97f7de2e2e95af.jpeg@f_auto?token=d1b83ac331458000c9ae2ca34b224275" alt="">
+             <div style="display: inline-block;width: 80%;">
+                <p style="background-color: rgb(61, 59, 59);color: white;width: 100%;text-align: left;"><strong>&nbsp;白油鸡枞</strong></p>
+                <p style="text-align: left;text-indent: 1em;opacity: 0.7;">你要是去云南人家做客，招待你油鸡枞，那绝对是最高礼仪了，谁要是收到别人送的油鸡枞，
+                那绝对是被对方放在心尖上的人！精选鸡枞菌，融合醇香菜籽油，搭配火辣辣椒与麻而不燥的花椒，纯手工制作，美味油鸡枞，香辣鲜麻，每一口都是味蕾的极致享受。
+                荤腥与素净在舌尖打了个照面。若是赶上年节，灶台边的土陶罐里还会飘出火腿的咸香，舀一勺浇在米饭上，能让人连扒三碗不停筷。
+                </p>
+             </div>
+            </div>
+            <hr>
+            <div>
+                <img src="https://pics0.baidu.com/feed/80cb39dbb6fd52665aab93d35c685624d60736f1.jpeg@f_auto?token=9e7e83bcde09cb6364342dc19a636264" alt="">
+                <div style="display: inline-block;width: 80%;">
+                    <p style="background-color: rgb(61, 59, 59);color: white;width: 100%;text-align: left;"><strong>&nbsp;老昆明羊汤锅</strong></p>
+                    <p style="text-align: left;text-indent: 1em;opacity: 0.7;">老昆明羊汤锅，又叫全羊汤锅，吃羊汤锅，讲究的是“原汤化原食”。
+                    店家通常会先为客人盛一碗清亮的羊汤，撒上葱花、芫荽，趁热喝下，暖意瞬间从胃里升腾至全身。随后，切成薄片的羊肉、羊肚、羊肝等陆续下锅，
+                    只需涮上几秒，蘸上特制的糊辣椒蘸水，入口鲜嫩弹牙，毫无腥膻。羊血旺滑嫩如豆腐，羊肠脆爽有嚼劲，每一口都是对味蕾的极致抚慰。
+                    </p>
+              </div>
+            </div>
+            <hr>
+            <div>
+                <img src="https://pics4.baidu.com/feed/d1160924ab18972b16ee50e01ebdba869f510a40.jpeg@f_auto?token=1d8b1346135464764a6d014b7db5191e" alt="">
+             <div style="display: inline-block;width: 80%;">
+                <p style="background-color: rgb(61, 59, 59);color: white;width: 100%;text-align: left;"><strong>&nbsp;野生菌火锅</strong></p>
+             <p style="text-align: left;text-indent: 1em;opacity: 0.7;">云南人是制作野生菌的行家，最著名的当属野生菌火锅，将菌子的鲜美发挥到极致。
+                云南人吃菌子讲究“鲜”和“原味”，蘸水也极简单——一碟椒盐，或者蒜末辣椒加酱油，为的是不掩盖菌子本身的香气。
+                吃的时候，先喝一碗汤，鲜得让人眯起眼；再夹一片松茸，蘸点盐，入口即化，唇齿留香。鸡枞煮久了会变韧，所以要快捞快吃，牛肝菌则越煮越香，吸饱了汤汁，滋味更浓。
+                经过慢火炖煮，鸡肉鲜嫩多汁，豆腐吸饱了浓郁的汤汁，入口即化。每逢年节，家家户户的灶台上都飘散着圆子鸡的香气，承载着曲靖人浓浓的乡愁。
+            </p>
+             </div>
+            </div>
+        </div>
+        <h1>云南美食相册</h1>
+        <div class="gallery">
+            <img src="https://i1.hdslb.com/bfs/archive/ca816da3daa487cca822a033416960d402b13afd.jpg" alt="云南风景1">
+            <img src="https://inews.gtimg.com/om_bt/OZFYFq2xK9YgXYr2-l32Hw8iBe2isuT_RRrFyfwplMrdAAA/641" alt="云南风景2">
+            <img src="https://qcloud.dpfile.com/pc/52Zazznbo42PatkoYSVSQ5hFcpNTbTKqm-s4LFF2pW-o7qJF_mOYGig0XZySUthK.jpg" alt="云南风景3">
+            <img src="https://qcloud.dpfile.com/pc/4E7tTZMHZLiz9t57b4tw55S_XIBgxR8JKdUJBj8nX-SkjN8bNUIedMn0CzPJ61Sv.jpg" alt="云南风景4">
+            <img src="https://qcloud.dpfile.com/pc/glxixiODxoHKobue5Z3b0m4V41TJHzHCkXBN0w1zL_hjlfzlnaa5mKt0DviN9Ogk.jpg" alt="云南风景5">
+            <img src="https://qcloud.dpfile.com/pc/3iaMeoFkmC9i1q74hIAv9dniSia5Vz8ILfxUF3zVkeOV4ytLq4kAdOECkl3rKfu6.jpg" alt="云南风景6">
+            <img src="https://qcloud.dpfile.com/pc/yAzZF_-OATVR3mIpImaabKzqzxd77kM2TujnFMPJwQKOy49x-iCOD4mvVJcr1l6I.jpg" alt="云南风景5">
+            <img src="https://qcloud.dpfile.com/pc/IYZkuIYgQDhhhShpzQvz4bKMBirYlHmJGSAYnRx1clpMtbS9sNV3mTccxViNRguA.jpg" alt="云南风景6">
+        </div>
+        <h1>云南美食视频</h1>
+        <div class="gallery1">
+           <video controls src="https://vdept3.bdstatic.com/mda-piqj88qi9fykrtez/360p/h264/1695648986349115190/mda-piqj88qi9fykrtez.mp4?v_from_s=hkapp-haokan-nanjing&auth_key=1749032754-0-0-27b3b03c99f3795334088631729b1a2d&bcevod_channel=searchbox_feed&pd=1&cr=0&cd=0&pt=3&logid=1554901521&vid=5578360552187272648&klogid=1554901521&abtest="></video>
+           <video controls src="https://vdept3.bdstatic.com/mda-pjkqa2jvuaedfrzm/cae_h264/1697996950509033594/mda-pjkqa2jvuaedfrzm.mp4?v_from_s=hkapp-haokan-nanjing&auth_key=1749033353-0-0-a75ac20bb1b9cebfdeac77f706bb70d2&bcevod_channel=searchbox_feed&pd=1&cr=0&cd=0&pt=3&logid=2153176162&vid=323857963454630956&klogid=2153176162&abtest="></video>
+           <video controls src="https://vdept3.bdstatic.com/mda-qhw1e3y3i1k89jhe/cae_h264/1725066279964704096/mda-qhw1e3y3i1k89jhe.mp4?v_from_s=hkapp-haokan-nanjing&auth_key=1749033385-0-0-2b12f157d875d863994b5398ea5b9e23&bcevod_channel=searchbox_feed&pd=1&cr=0&cd=0&pt=3&logid=2185182067&vid=8063590678254764059&klogid=2185182067&abtest="></video>
+           <video controls src="https://vd9.bdstatic.com/mda-re8uh64etw3i62pi/mb_debug/cae_h264/1746849631259080743/mda-re8uh64etw3i62pi.mp4?v_from_s=hkapp-haokan-nanjing&auth_key=1749033445-0-0-1c3610ab62a49edb62389827204d9dde&bcevod_channel=searchbox_feed&pd=1&cr=0&cd=0&pt=3&logid=2245846257&vid=15082678222065414378&klogid=2245846257&abtest="></video>
+           <video controls src="https://vdept3.bdstatic.com/mda-ra0873w80px4emi9/cae_h264/1735710515490888195/mda-ra0873w80px4emi9.mp4?v_from_s=hkapp-haokan-nanjing&auth_key=1749033489-0-0-57086d030d1b1bdaba0b2c1a3532e9bb&bcevod_channel=searchbox_feed&pd=1&cr=0&cd=0&pt=3&logid=2288891534&vid=595191820950863772&klogid=2288891534&abtest="></video>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer>
+        <p>&copy; 2025 小傅云南旅游 版权所有</p>
+    </footer>
+</body>
+</html>

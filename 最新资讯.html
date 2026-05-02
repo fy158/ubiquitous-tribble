@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <!-- 页面基础设置 -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小傅云南旅游 - 最新资讯</title>
+    <link rel="stylesheet" href="min.css">
+    <style>
+        body{
+            background-image: 
+             linear-gradient(rgba(255, 255, 255, 0.75), rgba(255, 255, 255, 0.6)),
+            url("https://qcloud.dpfile.com/pc/TrdZpLN1zkXDV4oN2FH98LdVnvHj694NKQu0_KA3ul4eYxZWRPQ7CJuw-PqyZBS4.jpg");
+        }
+        .loser{
+            width: 100%;
+            height: 400px;
+        }
+        .loser img{
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            object-position: top center;
+        }
+        .list{
+            width: 120px;
+            height: 220px;
+            background-color: rgb(247, 247, 249,0.7);
+            color: rgb(136, 76, 241);
+            padding: 5px;
+        }
+        .imgs{
+            width: 60%;
+            height: 230px;
+            margin-left:10px ;
+            margin-right: 10px;
+            background-image: url("https://img.tukuppt.com/ad_preview/00/18/84/5c99f152e6312.jpg!/fw/780");
+        }
+        .list ul,.list li ,.list a{
+            /* list-style: none; */
+            outline-style: none;
+            margin: 0;
+            padding: 0;
+            text-align: left;
+            /* 防止li标签原有样式溢出div */
+            list-style-position: inside;
+            text-decoration: none;
+            
+        }
+        .list a:hover{
+            color: orange;
+        }
+        .rr{width: 100%;
+            height: 230px;
+            display: flex;
+            gap: 13px;
+        }
+        .list2{
+            width: 25%;
+            height: 230px;
+            background-color: rgb(240, 240, 245,0.5);
+            text-align: left;padding: 10px;
+            font-size: 15px;
+            /* 不换行 */
+            white-space: nowrap;
+            /* 隐藏超出div的内容 */
+            overflow: hidden;
+            /* 溢出时省略号 */
+            text-overflow: ellipsis;
+            box-sizing: border-box;
+        }
+        summary{
+            /* 不换行 */
+            white-space: nowrap;
+            /* 隐藏超出div的内容 */
+            overflow: hidden;
+            /* 溢出时省略号 */
+            text-overflow: ellipsis;
+            box-sizing: border-box;
+        }
+        .ul2 li,.ul2{
+              display: inline-block;
+              list-style: none;
+              margin: 0;
+        }
+        .ul2 li{
+            margin-right: 20px;
+        }
+        .ul2 a{
+            text-decoration: none;
+            border-radius: 5px;
+            color: black;
+            padding: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+            transition: all 1s ease;
+
+        }
+        .ul2 a:hover{
+            cursor: pointer;
+            background-color: rgb(83, 83, 87);
+            color: white;
+            transform: scale(1.1);
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+        }
+        .ul2 li:first-child{
+          margin-right: 190px;
+        }
+        .ul2 li:last-child{
+            margin-left: 190px;
+            color: wheat;
+        }
+        .et{
+            margin-top: 10px;
+            width: 100%;
+            height: 497.02px;
+            display: flex;
+            gap: 13px;
+        }
+        .et1,.et2{
+            height: 497.02px;
+        }
+        .et1{
+            width: 35%;
+            background-position: center center;
+            border-radius: 10px;
+            background-image: url("https://ts1.tc.mm.bing.net/th/id/R-C.0c66013d44d5283ac8346e77af06e594?rik=MmHSlOtRqX3cbQ&riu=http%3a%2f%2fpic.616pic.com%2fys_bnew_img%2f00%2f06%2f43%2fPKiDb1sJuk.jpg&ehk=32UrPAlUgtXvAOoqPL%2flNpniN1OlPasfhcFtTIa4jiw%3d&risl=&pid=ImgRaw&r=0");
+        }
+        .et2{
+            width: 65%;
+        }
+        .gallery111 {
+            /* 把该元素的显示模式设定为网格布局，它的子元素会依据网格系统来排列。 */
+            display: grid;
+            /* 此属性对网格的列进行定义。repeat(5, 1fr) 代表创建 5 列，每一列的宽度是均等的，也就是每列都占据网格容器宽度的三分之一。 */
+            grid-template-columns: repeat(5, 1fr);
+            /* 该属性用于设置网格项之间的间距，这里设置的间距大小为 15 像素。 */
+            gap: 10px;
+        }
+        .gallery111 div{
+            width: 100%;
+            height: 370px;
+        }
+        .gallery111 div {
+            object-fit:cover;
+            border-radius: 8px;
+            transition: all 1s linear;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+        .gallery111 div:hover{
+            transform: scale(1.05);
+            box-shadow: 0 0 10px rgba(0,0,0,0.4);
+            cursor: pointer;}
+        /* .gallery111 img{
+            width: 100%;
+            height:300px;
+            object-fit: cover;
+            } */
+            .t1{
+                /* 相对定位 */
+                position: relative;
+            }
+            .t1 span{
+                /* 绝对定位 */
+                position: absolute;
+                top: 5%;
+                left: 10%;
+                /* Z轴方向移动 */
+                z-index: 1;
+            }
+            .t1 ul,.t1 li{
+                outline-style: none;
+                margin: 0;
+                padding: 0;
+                list-style: none;
+                color:orange;
+                display: inline-block;
+                text-align: left;
+            }
+            .t1 a{
+                color: orange;
+                text-decoration: none;
+                width: 80px;
+                height: 16px;
+                margin-left: 25px;
+            }
+            .dj{
+                width: 100%;
+                height: 238.26px;
+            }
+            .dj1{
+                width: 39.5%;
+                height: 100%;
+                object-fit:cover;
+                border-radius: 8px;
+                transition: all 1s linear;
+                box-shadow: 0 0 10px rgba(0,0,0,0.2);
+                float: left;
+                margin-right: 10px;
+            }
+            .dj1 img,.dj22 img,#k img{
+            width: 100%;
+            height:100%;
+            object-fit: cover;
+            }
+            .dj2 {
+            /* 把该元素的显示模式设定为网格布局，它的子元素会依据网格系统来排列。 */
+            display: grid;
+            /* 此属性对网格的列进行定义。repeat(5, 1fr) 代表创建 5 列，每一列的宽度是均等的，也就是每列都占据网格容器宽度的三分之一。 */
+            grid-template-columns: repeat(3, 1fr);
+            /* 该属性用于设置网格项之间的间距，这里设置的间距大小为 15 像素。 */
+            gap: 10px;
+            height: 100%;
+            width: 59.5%;
+            }
+            .dj2 div{
+                width: 100%;
+                height: 100%;
+            }
+            .dj2 div {
+                object-fit:cover;
+                border-radius: 8px;
+                transition: all 1s linear;
+                box-shadow: 0 0 10px rgba(0,0,0,0.2);
+            }
+            #k {
+            /* 把该元素的显示模式设定为网格布局，它的子元素会依据网格系统来排列。 */
+            display: grid;
+            /* 此属性对网格的列进行定义。repeat(5, 1fr) 代表创建 5 列，每一列的宽度是均等的，也就是每列都占据网格容器宽度的三分之一。 */
+            grid-template-columns: repeat(5, 1fr);
+            /* 该属性用于设置网格项之间的间距，这里设置的间距大小为 15 像素。 */
+            gap: 10px;
+            margin-top: 10px;
+            }
+            #k div{
+                width: 100%;
+                height: 100%;
+            }
+            #k div {
+                object-fit:cover;
+                border-radius: 8px;
+                transition: all 1s linear;
+                box-shadow: 0 0 10px rgba(0,0,0,0.2);
+            }
+            #dj22{
+                position: relative;
+            }
+            .t22{
+                position: absolute;
+                left: 5%;
+                bottom: 7%;
+                color:white;
+                font-size: 15px;
+                font: weight 400px;
+                z-index: 1000;
+                text-shadow: 0 0 10px rgba(0, 0, 0, 1);
+            }
+            .t1 a:hover{
+                color: rgb(236, 61, 13);
+            }
+            .oo {
+            /* 把该元素的显示模式设定为网格布局，它的子元素会依据网格系统来排列。 */
+            display: grid;
+            /* 此属性对网格的列进行定义。repeat(5, 1fr) 代表创建 5 列，每一列的宽度是均等的，也就是每列都占据网格容器宽度的三分之一。 */
+            grid-template-columns: repeat(4, 1fr);
+            /* 该属性用于设置网格项之间的间距，这里设置的间距大小为 15 像素。 */
+            gap: 20px;
+
+            }
+            .oo div{
+                width: 100%;
+                height: 256.76px;
+                border-radius: 50%;
+                /* 隐藏超出圆形边框的部分 */
+                overflow: hidden;
+            }
+            .oo div {
+                object-fit:cover;
+                border-radius: 50%;
+                transition: all 1s linear;
+                box-shadow: 0 0 10px rgba(0,0,0,0.2);
+            }
+            .ooo img{
+            width: 100%;
+            height:80%;
+            /* 让图片比例缩放并且填满父元素 */
+            object-fit: cover;
+            }
+            .et21{
+                 width: 100%;
+                 height: 165.67px;
+                 text-align: left;
+            }
+            
+</style>
+</head>
+<body>
+    <div class="loser">
+        <img  src="https://img.tukuppt.com/ad_preview/00/17/71/5c99d70d3f47b.jpg!/fw/980" alt="">
+    </div>
+    <!-- 导航栏 -->
+    <nav>
+        <ul>
+            <li><a href="首页.html">首页</a></li>
+            <li><a href="最新资讯.html">最新资讯</a></li>
+            <li><a href="旅游攻略.html">旅游攻略</a></li>
+            <li><a href="特色美食.html">特色美食</a></li>
+            <li><a href="登录界面.html">登录</a></li>
+        </ul>
+    </nav>
+
+    <!-- 主要内容区域 -->
+ 
+    <main>
+       
+       <div class="rr" style="">
+         <div class="list">
+              <ul type="square"><span style="font-weight: 200;font-size: 20px;color: rgb(44, 37, 251);">云南携旅</span>
+                <hr>
+                <li><a href="#">节日庆典</a></li>
+                <li><a href="#">会议展览</a></li>
+                <li><a href="#">旅游攻略</a></li>
+                <li><a href="#">旅游贴士</a></li>
+                <li><a href="#">滇南风采</a></li>
+                <li><a href="#">政策导向</a></li>
+              </ul>
+          </div>
+           <div class="imgs">
+
+           </div>
+           <div class="list2" style="">
+                <details>
+                         <summary>云南公园儿童乐园完成游乐设施的改詔工作</summary>
+                <p></p>
+                </details>
+                <details>
+                    <summary>正值蓝花楹观赏期,循着缕缕清香探寻奥秘</summary>
+                <p>梦想是什么颜色的，如果天空是蓝色的，幸福是什么颜色的，如果快乐是绿色的。一种树干挺拔、叶子舒展、花朵蓝紫的植物“精灵”身上，也许你能嗅到梦想与幸福的味道，梦幻而美好，宁静而悠远。是的，华南植物园的蓝花楹开花了。                
+                    　　人间芳菲已暮春，春天就这样快要走了，无法挽留。蓝花楹之美，恰如春光留给我们最后的回首一眸。</p>
+                </details>
+                <details>
+                           <summary>百亩荷花盛开 赏花正当时</summary>
+                <p></p>
+                </details>
+                <details>
+                   <summary>云南娃登央视唱响云南南童谣</summary>
+                <p></p>
+                </details>
+                <details>
+                          <summary>“体验式非遗博物馆”受热捧</summary>
+                <p></p>
+                </details>
+                <details>
+                         
+                <summary>南音展演影雕体验 世博会劲吹云南风</summary>
+                <p></p>
+                </details>
+                <details>
+                         <summary>猫头鹰一家 &nbsp;云大安家</summary>
+                <p></p>
+                </details>
+                <details>
+                       <summary>海上掠鸭，云南端午曾这样玩</summary>
+                <p></p>
+                </details>
+           </div>
+       </div>
+       <br>
+       <div style="width: 100%;height: 600px;">
+            <div style="width: 100%;height: 60px;background-color:rgba(241, 241, 244, 0.3);text-align: left;border-radius: 5px;">
+                <ul class="ul2">
+                    <li><h3 style="color:rgb(244, 87, 43);">精品路线>></h3></li>
+                    <li><a style="background-color:orange ;" href="#">七彩云南</a></li>
+                    <li><a style="background-color:rgb(49, 112, 239) ;" href="#">夜游云南</a></li>
+                    <li><a style="background-color:rgb(107, 237, 89) ;" href="#">滇南文化与世界遗产</a></li>
+                    <li><a style="background-color:rgb(20, 248, 229) ;" href="#">自驾游</a></li>
+                    <li><a style="background-color:rgb(231, 134, 150) ;" href="#">周边游</a></li>
+                    <li><a style="color: #f4dc04;" href="#">其他线路>></a></li>
+                </ul>
+            </div>
+            <div class="et">
+                   <div class="et1">
+
+                   </div>
+                   <div class="et2">
+                        <div class="et21">
+                           <img style="width: 240px;height: 142.9px;float: left;margin-right: 10px;" src="http://www.visitxm.com/tpImagesUpload/line_middle/hsd.jpg" alt="">
+                           <h3 style="margin-bottom: 0;margin-top: 0;"><em style="color: rgb(11, 176, 218);font-size: 40px;">01</em>&nbsp;澜沧江上看云南</h3>
+                           <p style="margin-top: 0px;text-indent: 4em;">犹如一张美丽的画卷出现在眼前,美不胜收</p>
+                        </div>
+                        <div class="et21" style="padding-top: 10px; border-top: 1px dashed #000 ;border-bottom: 1px dashed #000 ;">
+                            <img style="width: 240px;height: 142.9px;float: left;margin-right: 10px;" src="https://rsc546781347.github.io/Xia-Man/img/sjd.jpeg" alt="">
+                           <h3 style="margin-bottom: 0;margin-top: 0;"><em style="color: rgb(11, 176, 218);font-size: 40px;">02</em>&nbsp;赏经典华屋</h3>
+                           <p style="margin-top: 0px;text-indent: 4em;">设计博采中西之长,堪称中国绝技</p>
+                        </div>
+                        <div class="et21" style="padding-top: 10px;">
+                             <img style="width: 240px;height: 142.9px;float: left;margin-right: 10px;" src="https://rsc546781347.github.io/Xia-Man/img/36022f1a09174c25867be8d76af0ccdb.jpeg" alt="">
+                           <h3 style="margin-bottom: 0;margin-top: 0;"><em style="color: rgb(11, 176, 218);font-size: 40px;">03</em>&nbsp;街巷寻味</h3>
+                           <p style="margin-top: 0px;text-indent: 4em;">六大精品旅游路线,风景尽收眼底</p>
+                        </div>
+
+                   </div>
+            </div>
+       </div>
+       <div class="gallery111">
+            <div class="t1">
+                <span style="color: white;font-weight: 400;font-size: 20px;">景区</span>
+                <img src="http://www.visitxm.com/images/travel_guider_p001.jpg" alt="">
+                <ul>
+                <li><a href="http://www.visitxm.com:80/websearch/product_search.do?tp=websearch_filt_news&amp;q=3&amp;cat=1" target="_blank">5A级景区</a></li>
+                <li><a href="http://www.visitxm.com:80/websearch/product_search.do?tp=websearch_filt_news&amp;q=3&amp;cat=17" target="_blank">4A级景区</a></li>
+                <li><a href="http://www.visitxm.com:80/scenes24.jsp" target="_blank">云南24景</a></li>
+                <li><a href="http://www.visitxm.com:80/websearch/product_search.do?tp=websearch_filt_news&amp;q=3&amp;cat=5" target="_blank">主题乐园</a></li>
+                <li><a href="http://www.visitxm.com:80/websearch/product_search.do?tp=websearch_filt_news&amp;q=3&amp;cat=3" target="_blank">文博科教</a></li>
+                <li><a href="http://www.visitxm.com:80/websearch/product_search.do?tp=websearch_filt_news&amp;q=3&amp;cat=4" target="_blank">遗产古迹</a></li>
+</ul>
+            </div>
+            <div class="t1"><span style="color: white;font-weight: 400;font-size: 20px;">线路</span>
+                <img src="http://www.visitxm.com/images/travel_guider_p002.jpg" alt="">
+                <ul>
+                <li><a href="http://www.visitxm.com:80/websearch/product_search.do?tp=websearch_filt_line&amp;q=1&amp;cat=1" target="_blank">金砖雅游</a></li>
+                <li><a href="http://www.visitxm.com:80/websearch/product_search.do?tp=websearch_filt_line&amp;q=4&amp;cat=4" target="_blank">自驾游</a></li>
+                <li><a href="http://www.visitxm.com:80/websearch/product_search.do?tp=websearch_filt_line&amp;q=2&amp;cat=2" target="_blank">夜游云南</a></li>
+                <li><a href="http://www.visitxm.com:80/websearch/product_search.do?tp=websearch_filt_line&amp;q=5&amp;cat=5" target="_blank">周边游</a></li>
+                <li><a href="http://www.visitxm.com:80/websearch/product_search.do?tp=websearch_filt_line&amp;q=3&amp;cat=3" target="_blank">世界经典</a></li>
+                </ul>
+            </div>
+            <div class="t1"><span style="color: white;font-weight: 400;font-size: 20px;">美食</span>
+                <img src="http://www.visitxm.com/images/travel_guider_p003.jpg" alt="">
+             <ul>
+                <li><a href="http://www.visitxm.com:80/websearch/product_search.do?tp=websearch_filt_news&amp;q=5&amp;cat=4" target="_blank">私房佳肴</a></li>
+                <li><a href="http://www.visitxm.com:80/websearch/product_search.do?tp=websearch_filt_news&amp;q=5&amp;cat=1" target="_blank">地道美食</a></li>
+                <li><a href="http://www.visitxm.com:80/websearch/product_search.do?tp=websearch_filt_news&amp;q=5&amp;cat=2" target="_blank">海鲜排挡</a></li>
+                <li><a href="http://www.visitxm.com:80/websearch/product_search.do?tp=websearch_filt_news&amp;q=5&amp;cat=5" target="_blank">午茶晚茶</a></li>
+                <li><a href="http://www.visitxm.com:80/websearch/product_search.do?tp=websearch_filt_news&amp;q=5&amp;cat=3" target="_blank">养生素菜</a></li>
+                </ul>
+            </div>
+            <div class="t1"><span style="color: white;font-weight: 400;font-size: 20px;">酒店</span>
+                <img src="http://www.visitxm.com/images/travel_guider_p004.jpg" alt="">
+                <ul>
+                    <li><a href="http://www.visitxm.com:80/websearch/product_search.do?tp=websearch_filt_news&amp;q=6&amp;cat=1" target="_blank">5星级酒店</a></li>
+                    <li><a href="http://www.visitxm.com:80/websearch/product_search.do?tp=websearch_filt_news&amp;q=6&amp;cat=15" target="_blank">4星级酒店</a></li>
+                    <li><a href="http://www.visitxm.com:80/websearch/product_search.do?tp=websearch_filt_news&amp;q=6&amp;cat=16" target="_blank">3星级酒店</a></li>
+                    <li><a href="http://www.visitxm.com:80/websearch/product_search.do?tp=websearch_filt_news&amp;q=6&amp;cat=2" target="_blank">*高级酒店</a></li>
+                </ul>
+            </div>
+            <div class="t1"><span style="color: white;font-weight: 400;font-size: 20px;">购物
+            </span><img src="http://www.visitxm.com/images/travel_guider_p005.jpg" alt="">
+                <ul>
+                <li><a href="http://www.visitxm.com:80/websearch/product_search.do?tp=websearch_filt_news&amp;q=7&amp;cat=1" target="_blank">时尚商圈</a></li>
+                <li><a href="http://www.visitxm.com:80/websearch/product_search.do?tp=websearch_filt_news&amp;q=7&amp;cat=2" target="_blank">特色街区</a></li>
+                <li><a href="http://www.visitxm.com:80/websearch/product_search.do?tp=websearch_filt_news&amp;q=7&amp;cat=5" target="_blank">Love伴手</a></li>
+                <li><a href="http://www.visitxm.com:80/websearch/product_search.do?tp=websearch_filt_news&amp;q=7&amp;cat=3" target="_blank">跨境海淘</a></li>
+                <li><a href="http://www.visitxm.com:80/websearch/product_search.do?tp=websearch_filt_news&amp;q=7&amp;cat=4" target="_blank">退税政策</a></li>
+                </ul>
+            </div>
+            <br>
+            
+       </div>
+       <h1>热门推荐</h1>
+        <div class="dj">
+            <div class="dj1" id="dj22">
+                <span class="t22">云南植物园</span>
+                <img src="http://www.visitxm.com/tpImagesUpload/hot_big/yl.jpg" alt="">
+            </div>
+            <div class="dj2" >
+                <div class="dj22" id="dj22"><span class="t22">科技探索中心</span><img src="http://www.visitxm.com/tpImagesUpload/hot_small/cyd5.jpg" alt=""></div>
+                <div class="dj22" id="dj22"><span class="t22">农家乐</span><img src="http://www.visitxm.com/tpImagesUpload/hot_small/rygwqd.jpg" alt=""></div>
+                <div class="dj22" id="dj22"><span class="t22">游乐园</span><img src="http://www.visitxm.com/tpImagesUpload/hot_small/mhhd.jpg" alt=""></div>
+
+            </div>
+        </div>
+        <div class="dj" id="k">
+            <div id="dj22"><span class="t22">智慧云南</span><img src="http://xm.visitxm.com/tpImagesUpload/hot_small/des_pic00012.jpg" alt=""></div>
+            <div id="dj22"><span class="t22">地理展览</span><img src="http://xm.visitxm.com/tpImagesUpload/hot_small/des_pic00006.jpg" alt=""></div>
+            <div id="dj22"><span class="t22">地质景观</span><img src="http://www.visitxm.com/tpImagesUpload/hot_small/21437ea9-2804-44de-99a6-d4e9e84ea13f.jpg" alt=""></div>
+            <div id="dj22"><span class="t22">文化园</span><img src="http://www.visitxm.com/tpImagesUpload/hot_small/720e5bcb-6148-4c22-b4f7-d801190098d2.jpg" alt=""></div>
+            <div id="dj22"><span class="t22">紫陶街</span><img src="http://www.visitxm.com/tpImagesUpload/hot_small/z3d.jpg" alt=""></div>
+        </div>
+        <h1 style="margin-bottom: 0;">游记攻略</h1>
+        <h6 style="margin-top: 10px;">独行或同游,聪明的人与你在一起</h6>
+        <h5 id="ccccc"><a style="text-decoration: none;color: rgb(82, 171, 227); " href="http://www.visitxm.com/ ">MORE>></a></h5>
+        <div class="oo">
+            <div class="ooo"><img src="http://www.visitxm.com/images/strategy_p36.jpg" alt="">打卡圣地</div>
+            <div class="ooo"><img src="http://www.visitxm.com/images/strategy_p12.jpg" alt="">绝美梦幻夜景</div>
+            <div class="ooo"><img src="http://www.visitxm.com/images/strategy_p37.jpg" alt="">努力努力再努力</div>
+            <div class="ooo"><img src="http://www.visitxm.com/images/strategy_p38.jpg" alt="">生态之美</div>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer>
+        <p>&copy; 2025 小傅云南旅游 版权所有</p>
+    </footer>
+</body>
+</html>

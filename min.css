@@ -1,0 +1,308 @@
+/* 全局样式 */
+body {
+    font-family: "宋体";
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    background-color: #f5f5f5;
+    text-align: center;
+}
+
+/* 导航栏样式 */
+nav {
+    background-color: white;
+    padding: 15px 0;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav li {
+    margin: 0 15px;
+}
+
+nav a {
+    color:black;
+    text-decoration: none;
+    font-weight:400;
+    padding: 5px 10px;
+    border-radius: 25px;
+    transition: background-color 0.3s;
+    font-size: 25px;
+}
+
+nav a:hover {
+    background-color: black;
+    color: white;
+}
+
+/* 主要内容区域 */
+main {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color:rgba(245, 244, 244, 0.2);
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+h1 {
+    color: black;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* 页脚样式 */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 30px;
+}
+
+/* 图片样式 */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+ #fy{
+    background-color: black;
+    border-radius: 25px;
+    opacity: 0.65;
+    width: 75%;
+    padding: 10px 0;
+    margin: 87px auto;
+    transition: all 1s ease;
+}
+#fy:hover{
+    opacity: 0.75;
+    cursor: pointer;
+    transform: scale(1.15);
+}
+span{
+    font-size: 40px;
+    font-weight: 600;
+
+}
+ .hero {
+    text-align: center;
+    padding: 50px 20px;
+    border-radius: 7px;
+    background-color: #4CAF50;
+    color: white;
+    height: 250px;
+    margin-bottom: 30px;
+    background-image: url('https://pic4.zhimg.com/v2-7b5cb1365840d17bf0119cff0c010f16_r.jpg');
+    background-position: center center;
+    background-size: cover;
+
+}
+.hero h1 {
+    color: white;
+    font-size: 2.5em;
+}
+.p1{
+    width: 100%;
+    height: 219.28px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin: 30px auto;
+}
+.p01,.p02,.p03,.p04,.p05,.p06{
+    background-position: center center;
+    background-size: cover;
+    width: 30%;
+    border-radius: 10px;
+    min-width: 300px;
+    text-align: center;
+    height: 100%;
+    position: relative;
+    transition:all 1.5s ease;
+    overflow: hidden;
+}
+.p01{
+background-image: url("https://img95.699pic.com/photo/50078/6454.jpg_wh860.jpg" );
+}
+.p02{
+background-image: url("https://img.pconline.com.cn/images/upload/upc/tx/photoblog/1506/15/c14/8470044_8470044_1434364710769.jpg");
+}
+.p03{
+background-image: url("https://tr-osdcp.qunarzz.com/tr-osd-tr-manager/img/87e38796a7c19df670287cf3c8a575d4.jpg");
+}
+.p04{
+background-image: url("https://dimg04.c-ctrip.com/images/0103t120007p15j8sC2F6_R_1600_10000.jpg" );
+}
+.p05{
+background-image: url("https://dimg04.c-ctrip.com/images/100e1f000001gsyz3F73E_R_1600_10000.jpg");
+}
+.p06{
+background-image: url("https://dimg04.c-ctrip.com/images/0100h12000fei0a2oDF2D_R_1600_10000.jpg");
+}
+.as{
+    width: 100%;
+    margin-top:127px;
+    margin-bottom: 0px;
+    background-color: whitesmoke;
+    opacity: 0.8;
+    border-radius: 0 0 9.5px 9.5px;
+    position: absolute;
+}
+.sa{
+    padding: 0;
+    margin: 0;
+}
+.p01:hover,.p02:hover,.p03:hover,.p04:hover,.p05:hover,.p06:hover{
+    width: 31%;
+    height: 101%;
+    cursor: pointer;
+    transform: scale(1.15);
+    box-shadow: 0 0 20px rgba(0,0,0,0.4);
+}
+.p01:hover .as,.p02:hover .as,.p03:hover .as,.p04:hover .as,.p05:hover .as,.p06:hover .as{
+/* opacity: 0;取消透明,改用过度下拉. */
+    margin-top:218px;
+}
+.p01,.p02,.p03,.p04,.p05,.p06{
+    background-position: center center;
+    background-size: cover;
+    width: 30%;
+    border-radius: 10px;
+    min-width: 300px;
+    text-align: center;
+    height: 100%;
+    position: relative;
+    transition:all 1.5s linear;
+    transition:transform 1.5s ease;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+.p2{
+    width: 100%;
+    height: 420px;
+    display: flex;
+    margin: 30px auto;
+    /* overflow: auto; */
+}
+.p21,.p22{
+    height: 100%;
+    margin-left:15px;
+    margin-right: 15px;
+}
+.p21{
+    width: 55%;
+    float: left;
+    background-position: right bottom;
+    background-size: cover;
+    position: relative;
+    background-image: url("https://img1.baidu.com/it/u=294023484,1972760769&fm=253&fmt=auto&app=138&f=JPEG?w=1066&h=800");
+    border-radius: 10px;
+    transition: all 1s ease;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+.p22{
+    width: 39%;
+    float: right;
+    height: 100%;
+}
+.top,.bottom{
+    width: 100%;
+    height: 48%;
+    background-color: aquamarine;
+    position: relative;
+    transition: all 1s ease;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+.top:hover,.bottom:hover,.p21:hover{
+    transform: scale(1.08);
+    cursor: pointer;
+    box-shadow: 0 0 20px rgba(0,0,0,0.4);
+}
+.top{
+    margin-bottom: 16.3px;
+    background-position: center center;
+    border-radius: 10px;
+    background-image: url("https://gimg2.baidu.com/image_search/src=http%3A%2F%2Fimage109.360doc.com%2FDownloadImg%2F2024%2F10%2F2803%2F290069629_2_20241028031052364.jpeg&refer=http%3A%2F%2Fimage109.360doc.com&app=2002&size=f9999,10000&q=a80&n=0&g=0n&fmt=auto?sec=1751589388&t=b4af2fa0f01563632c5780d7056315f3");
+}
+.bottom{
+    margin-bottom: 16.3px;
+    background-position: center top;
+    border-radius: 10px;
+    background-image: url("https://aigc-image.bj.bcebos.com/miaobi/5mao/b%275pil6IqC5LqR5Y2X5peF5ri45pS755WlXzE3MjM5NjEzMDguMjA4ODg1NA%3D%3D%27/0.png");
+}
+.top1{
+    display: inline-block;
+    width: 50%;
+    position: absolute;
+    left: 20px;
+    bottom: 20px;
+}
+.t2{
+    color: white;
+    font-size: 20px;
+    text-align: left ;
+    margin: 0;
+}
+#k{
+    font-size:15px ;
+}
+.f{
+    text-align: left;
+    text-indent: 2em;
+}
+.iw{
+    float: left;
+    width: 30%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    margin: 10px;
+    transition: all 1s linear;
+    box-shadow:0 0 10px rgba(0,0,0,0.1) ;
+
+}
+.iw:hover{
+    cursor: pointer;
+    transform: scale(1.05);
+    box-shadow:0 0 10px rgba(0,0,0,0.2) ;
+}
+.gallery2 {
+    /* 把该元素的显示模式设定为网格布局，它的子元素会依据网格系统来排列。 */
+    display: grid;
+    /* 此属性对网格的列进行定义。repeat(3, 1fr) 代表创建 3 列，每一列的宽度是均等的，也就是每列都占据网格容器宽度的三分之一。 */
+    grid-template-columns: repeat(3, 1fr);
+    /* 该属性用于设置网格项之间的间距，这里设置的间距大小为 20 像素。 */
+    gap: 20px;
+    /* 为网格容器的内部四周添加 20 像素的内边距，使内容与容器边缘保持一定距离。 */
+    padding: 20px;
+}
+.gallery2 div{
+    width: 100%;
+    height: 350px;
+}
+.gallery2 div {
+    object-fit:cover;
+    border-radius: 8px;
+    transition: all 1s linear;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    opacity:1;
+}
+.gallery2 div:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgba(0,0,0,0.4);
+    cursor: pointer;
+}
+    .gallery2 img{
+    width: 100%;
+    height:200px;
+    object-fit: cover;
+    }

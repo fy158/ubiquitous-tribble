@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+                const arrInsert = [99, 2, 40, 1, 53, 66, 22, 11, 0];
+          let roundInsert = 0;
+          for (let i = 1; i < arrInsert.length; i++) {
+              roundInsert++;
+              let current = arrInsert[i];
+              let j = i - 1;
+              let compareCount = 0;
+              while (j >= 0 && arrInsert[j] > current) {
+                  compareCount++;
+                  arrInsert[j + 1] = arrInsert[j];
+                  j--;
+              }
+              arrInsert[j + 1] = current;
+              console.log(`第 ${roundInsert} 轮，比较次数：${compareCount}`);
+          }
+          console.log("插入排序后数组：", arrInsert);
+          console.log("总轮数：", roundInsert);
+  </script>
+</body>
+</html>

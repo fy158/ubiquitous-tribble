@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <!-- 页面基础设置 -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小傅云南旅游 - 登录</title>
+    <link rel="stylesheet" href="min.css">
+    <style>
+        main{
+            position: relative;
+            /* 将脱离文档流的子元素包含在父元素内部 */
+            overflow: hidden;
+            width: 100%;
+            height: 700px;
+        }
+        .a{
+            position: absolute;
+            overflow: hidden;
+            border-radius: 15px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            width: 100%;
+            height: 100%;
+            /* 通过外边距等方式一起设置子元素位置 */
+            margin: 0px auto;
+            z-index: 1;
+            left: 0;
+            top: 0;
+            opacity: 0.6;
+        }
+        .b{
+           display: flex;
+           width: 500%;
+           height: 100%;
+           animation: lb 15s infinite;
+        }
+        .a1{
+            width: 20%;
+            transition: all 0.5s ease-in-out;
+            overflow: hidden;
+        }
+        @keyframes lb {
+            0%, 16% { transform: translateX(0); } /* 显示第1张图 */
+            20%, 36% { transform: translateX(-20%); } /* 显示第2张图 */
+            40%, 56% { transform: translateX(-40%); } /* 显示第3张图 */
+            60%, 76% { transform: translateX(-60%); } /* 显示第4张图 */
+            80%, 100% { transform: translateX(-80%); } /* 显示第5张图 */
+        }
+        img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        /* 登录表单专用样式 */
+        .login-form {
+            left: 32%;
+            top:14%;
+            position: absolute;
+            z-index: 2;
+            width: 400px;
+            height: 500px;
+            margin: 0px auto;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            text-align: center;
+            background-image:linear-gradient( rgba(255, 255, 255, 0.35));
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+            backdrop-filter: blur(15px);
+        }
+        .form-group {
+            margin: 20px auto;
+            transition: box-shadow 1s ease;
+
+        }
+        .form-group input {
+            width: 400px;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: none;
+            outline: none;
+            border-radius: 4px;
+            box-sizing: border-box;
+            background-color:rgba(121, 108, 108, 0.176);
+            border-bottom:1px solid #666 ;
+        }
+        .form-group:hover input{
+            background-color:rgba(121, 108, 108, 0.676);
+            cursor: pointer;
+            box-shadow:0 0 10px rgba(0,0,0,0.3) ;
+        }
+        .login-btn {
+            width: 100%;
+            padding: 10px;
+            background-color: #222;
+            color: white;
+            border: none;
+            position: relative;
+            z-index: 1;
+            border-radius: 20px;
+            cursor: pointer;
+            opacity: 0.7;
+        }
+        .login-btn::before{
+            content: "";
+            width: 103%;
+            height: 103%;
+            background: #222;
+            position: absolute;
+            top: 0px;
+            left: -4px;
+            transition: all 0.35s;
+            border-radius: 20px;
+            z-index: -1;
+            background: linear-gradient(45deg,red,orange,yellow,green,cyan,blue,purple,red);
+            filter:blur(5px);
+            background-size: 1000%;
+            animation: sa 40s linear infinite;
+            animation: ass 15s infinite ease;
+            opacity: 0;
+        }
+        @keyframes sa {
+            0%{background-position: 0 0;}
+            100%{background-position: 1000% 0;}
+        }
+        @keyframes ass{
+            from{
+                filter: hue-rotate(0deg) blur(10px);
+                opacity: 0.5;
+            }
+            to{
+                filter: hue-rotate(360deg) blur(15px);
+                opacity: 0.8;
+            }
+        }
+        .login-btn::after{
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height:100%;
+            background: #222;
+            border-radius: 20px;
+            cursor: pointer;
+            z-index: -1;
+            opacity: 0.7;
+        }
+        .login-btn:hover::before{opacity: 0.7;}
+        .login-btn:active::after{opacity: 0;}
+        .aaaa{
+            margin: 0 auto;
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            margin-bottom: 10px;
+            overflow: hidden;
+            opacity: 0.85;
+        }
+        .aaaa img{
+            object-fit: cover;
+            border-radius: 50%;
+        }
+        .aaaa img:hover{
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav>
+        <ul>
+            <li><a href="首页.html">首页</a></li>
+            <li><a href="最新资讯.html">最新资讯</a></li>
+            <li><a href="旅游攻略.html">旅游攻略</a></li>
+            <li><a href="特色美食.html">特色美食</a></li>
+            <li><a href="登录界面.html">登录</a></li>
+        </ul>
+    </nav>
+
+    <!-- 主要内容区域 -->
+    <main>
+       
+        <div class="login-form">
+             <h1 style="margin-top: 0;margin-bottom: 10px;color: white;">用户登录</h1>
+             <div class="aaaa">
+               <img src="https://ts1.tc.mm.bing.net/th/id/R-C.4c848530d5db0372269a3d9eee485151?rik=RaV6%2fsh0GmVMtw&riu=http%3a%2f%2fimgs.aixifan.com%2flive%2f1483416197972%2f1483416197972.jpg&ehk=hedtNts0LGHxuGmui0GMdUsvMrEONZz410kBlMoZfSc%3d&risl=1&pid=ImgRaw&r=0" alt="">
+             </div>
+            <form>
+                <div class="form-group">
+                    <input type="text" id="username" placeholder="请输入用户名">
+                </div>
+                <div class="form-group">
+                    <input type="password" id="password" placeholder="请输入密码">
+                </div>
+                <button type="submit" class="login-btn">登录</button>
+            </form>
+        </div>
+        <div class="a" >
+           <div class="b">
+                <div class="a1">
+                <img src="https://qcloud.dpfile.com/pc/bnEr0q-fSd3NBDfALLytvdes_jQUOlFHAO1STE_rlc54wQog05avdTDtdGI0o4RV.jpg" alt="">
+                </div>
+                <div class="a1">
+                    <img src="http://img0.baidu.com/it/u=3760475649,3072986137&fm=253&app=138&f=JPEG?w=751&h=500" alt="">
+                </div>
+                <div class="a1">
+                <img src="https://qcloud.dpfile.com/pc/xOmadQCGBYU8_x1EL5WlMwQuneEMbcGlSAJwqQr8ftwopzl7UKxf251v2HlD_Lu0.jpg" alt="">
+                </div>
+                <div class="a1">
+                <img src="https://qcloud.dpfile.com/pc/cmY3-gHdl2tGSiMS7GXO738ejx6ulkyDxh1fGo_jUk6lhUOoW7oyZTqCKfhHSUSc.jpg" alt="">
+                </div>
+                <div class="a1">
+                <img src="https://qcloud.dpfile.com/pc/3wk3fIqxdJevi6uR6Vyp_QmpSa9YM-HcLYlhGx8KsHRFwgTqmroIqbezHF6NpusZ.jpg" alt="">
+                </div>
+           </div>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer>
+        <p>&copy; 2025 小傅云南旅游 版权所有</p>
+    </footer>
+</body>
+</html>
